@@ -1,2 +1,7 @@
-# quarto_tutorial
-Tutorial for reproducible programming in R-studio with Quarto
+# my-reproducible manuscript
+
+<!-- badges: start -->
+<!-- badges: end -->
+
+The goal of my-reproducible-manuscript is to ...
+
